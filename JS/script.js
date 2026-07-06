@@ -69,4 +69,18 @@ function showCards() {
   });
 }
 
+// About
+const aboutSection = document.querySelector("#about .row");
+
+function showAbout() {
+  const trigger = window.innerHeight * 0.85;
+  const top = aboutSection.getBoundingClientRect().top;
+
+  if (top < trigger) {
+    aboutSection.classList.add("show");
+  }
+}
+
+window.addEventListener("scroll", showAbout);
+
 window.addEventListener("scroll", showCards);
