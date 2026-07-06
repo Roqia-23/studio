@@ -32,22 +32,41 @@ window.addEventListener("scroll", () => {
 });
 
 // Hero slider
-let index=0
+let index = 0;
 
-const slides =document.querySelectorAll(".slide");
+const slides = document.querySelectorAll(".slide");
 
-function showSlide(i){
-    slides.forEach(slide =>slide.classList.remove("active"));
-    slides[i].classList.add("active");
+function showSlide(i) {
+  slides.forEach((slide) => slide.classList.remove("active"));
+  slides[i].classList.add("active");
 }
 
-function nextSlide(){
-    index++;
-    if (index >= slides.length){
-        index=0;
-    }
-    showSlide(index);
+function nextSlide() {
+  index++;
+  if (index >= slides.length) {
+    index = 0;
+  }
+  showSlide(index);
 }
 
 showSlide(index);
-setInterval(nextSlide,3000);
+setInterval(nextSlide, 3000);
+
+// Service
+const cards = document.querySelectorAll(".service-card");
+
+function showCards() {
+  const trigger = window.innerHeight * 0.85;
+
+  cards.forEach((card, index) => {
+    const top = card.getBoundingClientRect().top;
+
+    if (top < trigger) {
+      setTimeout(() => {
+        card.classList.add("show");
+      }, index * 150);
+    }
+  });
+}
+
+window.addEventListener("scroll", showCards);
