@@ -44,3 +44,12 @@ body{
 .btn-primary:hover{
     background: #3b82f6;
 }
+
+.navbar.scrolled{
+    background: #fff;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.navbar.scrolled .nav-link{
+    color: #333;
+}
