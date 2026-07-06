@@ -53,3 +53,10 @@ body{
 .navbar.scrolled .nav-link{
     color: #333;
 }
+
+/* Hero Design */
+.hero {
+    height: 100vh;
+    position: relative;
+    overflow: hidden ;
+}
