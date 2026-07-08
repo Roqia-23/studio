@@ -165,6 +165,158 @@ body {
   transform: translateY(0);
 }
 
+/* Projects Design */
+
+.projects{
+    background:#0F172A;
+    padding:100px;
+}
+
+.section-title{
+    color:#8B5CF6;
+    font-size:40px;
+    font-weight:700;
+}
+
+.section-subtitle{
+    color:#94A3B8;
+    margin-top:10px;
+}
+
+.project-card{
+
+    opacity:1;
+
+    transform:translateY(70px);
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-10px);
+
+}
+.large{
+
+    height:624px;
+
+}
+
+.project-card img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.7s;
+
+}
+
+.project-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(15,23,42,.75);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    opacity:0;
+
+    transition:.5s;
+
+}
+
+.project-overlay h3{
+
+    color:white;
+
+    margin-bottom:15px;
+
+    transform:translateY(20px);
+
+    transition:.5s;
+
+}
+
+.project-overlay a{
+
+    color:white;
+
+    text-decoration:none;
+
+    border:2px solid #8B5CF6;
+
+    padding:10px 25px;
+
+    border-radius:30px;
+
+    transition:.4s;
+
+    transform:translateY(20px);
+
+}
+
+.project-card:hover img{
+
+    filter:brightness(.6);
+
+}
+
+.project-card:hover .project-overlay{
+
+    opacity:1;
+
+}
+
+.project-card:hover h3,
+.project-card:hover a{
+
+    transform:translateY(0);
+
+}
+
+.project-overlay a:hover{
+
+    background:#8B5CF6;
+
+    box-shadow:0 0 20px #8B5CF6;
+
+}
+
+.project-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:20px;
+
+    border:2px solid transparent;
+
+    transition:.5s;
+
+}
+
+.project-card:hover::before{
+
+    border-color:#8B5CF6;
+
+    box-shadow:0 0 35px rgba(139,92,246,.6);
+
+}
+
 /* About Design */
 .about{
   background:#0F172A;
