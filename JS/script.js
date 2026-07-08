@@ -91,3 +91,118 @@ topBtn.addEventListener("click", function () {
     behavior: "smooth",
   });
 });
+
+// /* ==========================
+//       TESTIMONIAL SWIPER
+// ========================== */
+
+
+// const swiper = new Swiper(".testimonialSwiper", {
+
+
+//     loop:true,
+
+
+//     autoplay:{
+
+//         delay:3000,
+
+//         disableOnInteraction:false,
+
+//     },
+
+
+//     speed:800,
+
+
+//     spaceBetween:30,
+
+
+//     pagination:{
+
+//         el:".swiper-pagination",
+
+//         clickable:true,
+
+//     },
+
+
+//     navigation:{
+
+//         nextEl:".swiper-button-next",
+
+//         prevEl:".swiper-button-prev",
+
+//     },
+
+
+//     breakpoints:{
+
+
+//         0:{
+
+//             slidesPerView:1,
+
+//         },
+
+
+//         768:{
+
+//             slidesPerView:2,
+
+//         },
+
+
+//         1200:{
+
+//             slidesPerView:3,
+
+//         }
+
+
+//     }
+
+
+// });
+
+const swiper = new Swiper(".testimonialSwiper", {
+  loop: true,
+
+  slidesPerView: 3,
+
+  spaceBetween: 30,
+
+  speed: 4000,
+
+  autoplay: {
+    delay: 0,
+
+    disableOnInteraction: false,
+  },
+
+  pagination: {
+    el: ".swiper-pagination",
+
+    clickable: true,
+  },
+
+  navigation: {
+    nextEl: ".swiper-button-next",
+
+    prevEl: ".swiper-button-prev",
+  },
+
+  breakpoints: {
+    0: {
+      slidesPerView: 1,
+    },
+
+    768: {
+      slidesPerView: 2,
+    },
+
+    1200: {
+      slidesPerView: 3,
+    },
+  },
+});

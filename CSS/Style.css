@@ -14,6 +14,7 @@ body {
   transition: 0.4s;
   padding: 18px 0;
   background: transparent;
+  top: 0;
 }
 .navbar-brand {
   font-weight: bold;
@@ -21,14 +22,14 @@ body {
 }
 .nav-link {
   margin: 0 10px;
-  color: #cbd5e1;
+  color: #8B5CF6;
   transition: 0.3s;
 }
 .nav-link:hover {
-  color: #8b5cf6;
+  color: #fff;
 }
 .nav-link.active {
-  color: #3b82f6 !important;
+  color: #8B5CF6 !important;
   font-weight: 600;
 }
 .nav-link::after {
@@ -42,7 +43,8 @@ body {
   padding: 8px 18px;
 }
 .btn-primary:hover {
-  background: #3b82f6;
+  background: #fff;
+  color: #8B5CF6;
 }
 
 .navbar.scrolled {
@@ -52,7 +54,7 @@ body {
 }
 
 .navbar.scrolled .nav-link {
-  color: #fff;
+  color:#fff ;
 }
 
 /* Hero Design */
@@ -147,7 +149,7 @@ body {
 }
 
 .service-card:hover .service-icon{
-  color: #3b82f6;
+  color: #fff;
   transform: scale(1.2);
 }
 
@@ -208,7 +210,7 @@ body {
 
     height:100%;
 
-    object-fit:cover;
+    object-fit:contain;
 
     transition:.7s;
 
@@ -357,7 +359,7 @@ body {
 }
 
 .btn-neon:hover{
-  background:#3b82f6;
+  background:#fff;
 }
 
 .about .show{
@@ -365,6 +367,175 @@ body {
   transform:translateY(0);
 }
 
+/* Testimonials Design */
+/* ==========================
+   TESTIMONIALS SECTION
+========================== */
+
+.testimonials{
+
+    background:#0F172A;
+
+}
+
+
+.testimonial-card{
+
+    background:rgba(30,41,59,.6);
+
+    border:1px solid rgba(139,92,246,.2);
+
+    border-radius:25px;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    transition:.5s ease;
+
+    backdrop-filter:blur(10px);
+
+}
+
+
+.testimonial-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 35px rgba(139,92,246,.35);
+
+    border-color:#8B5CF6;
+
+}
+
+
+
+/* User Image */
+
+.testimonial-card img{
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    margin-bottom:20px;
+
+    border:3px solid #8B5CF6;
+
+}
+
+
+
+/* Name */
+
+.testimonial-card h3{
+
+    color:white;
+
+    font-size:22px;
+
+    margin-bottom:5px;
+
+}
+
+
+
+/* Job */
+
+.testimonial-card span{
+
+    color:#8B5CF6;
+
+    font-size:14px;
+
+}
+
+
+
+/* Text */
+
+.testimonial-card p{
+
+    color:#CBD5E1;
+
+    margin:20px 0;
+
+    line-height:1.7;
+
+}
+
+
+
+/* Stars */
+
+.stars{
+
+    color:#FACC15;
+
+    letter-spacing:5px;
+
+    font-size:20px;
+
+}
+
+
+
+/* Swiper spacing */
+
+.testimonialSwiper{
+
+    padding:30px 10px 60px;
+
+}
+
+
+.testimonial-card{
+
+    opacity:0;
+
+    animation:showCard .8s forwards;
+
+}
+
+
+.swiper-slide:nth-child(2) .testimonial-card{
+
+    animation-delay:.2s;
+
+}
+
+
+.swiper-slide:nth-child(3) .testimonial-card{
+
+    animation-delay:.4s;
+
+}
+
+
+@keyframes showCard{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
 /* footer */
 
 .footer{
@@ -518,11 +689,12 @@ body {
 
 #topBtn:hover{
 
-    background: #3b82f6;
+    background: #fff;
 
     transform: translateY(-6px);
 
-    box-shadow: 0 0 25px #3b82f6;
+    box-shadow: 0 0 25px #8B5CF6;
+    color: #8b5cf6;
 
 }
 
